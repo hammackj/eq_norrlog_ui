@@ -725,6 +725,246 @@
 		<AlignLeft>false</AlignLeft>
 	</Label>
 
+	<Label item="BW_Buff30_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>732</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>31</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff31_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>756</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>32</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff32_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>780</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>33</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff33_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>804</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>34</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff34_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>828</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>35</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff35_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>852</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>36</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff36_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>876</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>37</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff37_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>900</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>38</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff38_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>924</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>39</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="BW_Buff39_Number">
+		<ScreenID>Buff28Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>948</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>40</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
 <!-- End number labels -->
 <!-- Start buff labels -->
 
@@ -1328,6 +1568,206 @@
 		<AlignRight>true</AlignRight>
 	</Label>
 
+	<Label item ="BW_Buff30_Label">
+		<ScreenID>Buff30Label</ScreenID>
+		<EQType>530</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff31_Label">
+		<ScreenID>Buff31Label</ScreenID>
+		<EQType>531</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff32_Label">
+		<ScreenID>Buff32Label</ScreenID>
+		<EQType>532</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff33_Label">
+		<ScreenID>Buff33Label</ScreenID>
+		<EQType>533</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff34_Label">
+		<ScreenID>Buff34Label</ScreenID>
+		<EQType>534</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff35_Label">
+		<ScreenID>Buff35Label</ScreenID>
+		<EQType>535</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff36_Label">
+		<ScreenID>Buff36Label</ScreenID>
+		<EQType>536</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff37_Label">
+		<ScreenID>Buff37Label</ScreenID>
+		<EQType>537</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff38_Label">
+		<ScreenID>Buff38Label</ScreenID>
+		<EQType>538</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="BW_Buff39_Label">
+		<ScreenID>Buff39Label</ScreenID>
+		<EQType>539</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
 <!-- End buff labels -->
 	
 	<Button item="BW_Player_Buff_Template">
@@ -1414,6 +1854,16 @@
 		<Pieces>BW_Buff27_Label</Pieces>
 		<Pieces>BW_Buff28_Label</Pieces>
 		<Pieces>BW_Buff29_Label</Pieces>
+		<Pieces>BW_Buff30_Label</Pieces>
+		<Pieces>BW_Buff31_Label</Pieces>
+		<Pieces>BW_Buff32_Label</Pieces>
+		<Pieces>BW_Buff33_Label</Pieces>
+		<Pieces>BW_Buff34_Label</Pieces>
+		<Pieces>BW_Buff35_Label</Pieces>
+		<Pieces>BW_Buff36_Label</Pieces>
+		<Pieces>BW_Buff37_Label</Pieces>
+		<Pieces>BW_Buff38_Label</Pieces>
+		<Pieces>BW_Buff39_Label</Pieces>
 	</TileLayoutBox>
 
 	<TileLayoutBox item="BW_Number">
@@ -1462,6 +1912,16 @@
 		<Pieces>BW_Buff27_Number</Pieces>
 		<Pieces>BW_Buff28_Number</Pieces>
 		<Pieces>BW_Buff29_Number</Pieces>
+		<Pieces>BW_Buff30_Number</Pieces>
+		<Pieces>BW_Buff31_Number</Pieces>
+		<Pieces>BW_Buff32_Number</Pieces>
+		<Pieces>BW_Buff33_Number</Pieces>
+		<Pieces>BW_Buff34_Number</Pieces>
+		<Pieces>BW_Buff35_Number</Pieces>
+		<Pieces>BW_Buff36_Number</Pieces>
+		<Pieces>BW_Buff37_Number</Pieces>
+		<Pieces>BW_Buff38_Number</Pieces>
+		<Pieces>BW_Buff39_Number</Pieces>
 	</TileLayoutBox>
 
 	<Screen item="BuffWindow">
@@ -1473,7 +1933,7 @@
 		</Location>
 		<Size>
 			<CX>196</CX>
-			<CY>708</CY>
+			<CY>948</CY>
 		</Size>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>

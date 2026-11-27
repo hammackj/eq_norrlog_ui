@@ -13,7 +13,7 @@
  <Ui2DAnimation item="A_TargetBoxTop">
     <Cycle>false</Cycle>
     <Frames>
-      <Texture>TargetBox.tga</Texture>
+      <Texture>NL_DRAW</Texture>
 		<Location>
 			<X>0</X>
 			<Y>0</Y>
@@ -28,7 +28,7 @@
   <Ui2DAnimation item="A_TargetBoxBottom">
     <Cycle>false</Cycle>
     <Frames>
-      <Texture>TargetBox.tga</Texture>
+      <Texture>NL_DRAW</Texture>
       <Location>
 		<X>0</X>
 		<Y>0</Y>
@@ -43,7 +43,7 @@
   <Ui2DAnimation item="A_TargetBoxLeft">
     <Cycle>false</Cycle>
     <Frames>
-      <Texture>TargetBox.tga</Texture>
+      <Texture>NL_DRAW</Texture>
       <Location>
 		<X>0</X>
 		<Y>0</Y>
@@ -58,7 +58,7 @@
   <Ui2DAnimation item="A_TargetBoxRight">
     <Cycle>false</Cycle>
     <Frames>
-      <Texture>TargetBox.tga</Texture>
+      <Texture>NL_DRAW</Texture>
       <Location>
 		<X>0</X>
 		<Y>0</Y>
@@ -73,7 +73,7 @@
   <Ui2DAnimation item="A_TargetBoxFill">
     <Cycle>false</Cycle>
     <Frames>
-      <Texture>TargetBox.tga</Texture>
+      <Texture>NL_DRAW</Texture>
 		<Location>
 			<X>0</X>
 			<Y>0</Y>

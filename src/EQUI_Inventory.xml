@@ -1013,9 +1013,9 @@
 		</Size>
 		<GaugeOffsetY>0</GaugeOffsetY>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>218</R>
+			<G>165</G>
+			<B>32</B>
 		</FillTint>
 		<LinesFillTint>
 			<R>0</R>
@@ -1601,9 +1601,9 @@
 		</Size>
 		<GaugeOffsetY>0</GaugeOffsetY>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>218</R>
+			<G>165</G>
+			<B>32</B>
 		</FillTint>
 		<LinesFillTint>
 			<R>0</R>

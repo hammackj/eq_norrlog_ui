@@ -70,9 +70,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>82</EQType>
 		<GaugeDrawTemplate>
@@ -204,9 +204,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>83</EQType>
 		<GaugeDrawTemplate>
@@ -337,9 +337,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>84</EQType>
 		<GaugeDrawTemplate>
@@ -470,9 +470,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>85</EQType>
 		<GaugeDrawTemplate>
@@ -603,9 +603,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>86</EQType>
 		<GaugeDrawTemplate>
@@ -736,9 +736,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>87</EQType>
 		<GaugeDrawTemplate>
@@ -869,9 +869,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>88</EQType>
 		<GaugeDrawTemplate>
@@ -1002,9 +1002,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>89</EQType>
 		<GaugeDrawTemplate>
@@ -1135,9 +1135,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>90</EQType>
 		<GaugeDrawTemplate>
@@ -1268,9 +1268,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>91</EQType>
 		<GaugeDrawTemplate>
@@ -1401,9 +1401,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>92</EQType>
 		<GaugeDrawTemplate>
@@ -1534,9 +1534,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>93</EQType>
 		<GaugeDrawTemplate>
@@ -1667,9 +1667,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>94</EQType>
 		<GaugeDrawTemplate>
@@ -1800,9 +1800,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>95</EQType>
 		<GaugeDrawTemplate>
@@ -1933,9 +1933,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>96</EQType>
 		<GaugeDrawTemplate>
@@ -2066,9 +2066,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>97</EQType>
 		<GaugeDrawTemplate>
@@ -2199,9 +2199,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>98</EQType>
 		<GaugeDrawTemplate>
@@ -2332,9 +2332,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>99</EQType>
 		<GaugeDrawTemplate>
@@ -2465,9 +2465,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>100</EQType>
 		<GaugeDrawTemplate>
@@ -2598,9 +2598,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>101</EQType>
 		<GaugeDrawTemplate>
@@ -2731,9 +2731,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>171</EQType>
 		<GaugeDrawTemplate>
@@ -2864,9 +2864,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>172</EQType>
 		<GaugeDrawTemplate>
@@ -3018,9 +3018,9 @@
 		<GaugeOffsetY>-2</GaugeOffsetY>
 		<RelativePosition>true</RelativePosition>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>245</R>
+			<G>214</G>
+			<B>48</B>
 		</FillTint>
 		<EQType>173</EQType>
 		<GaugeDrawTemplate>

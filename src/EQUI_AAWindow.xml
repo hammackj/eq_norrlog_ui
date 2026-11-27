@@ -382,9 +382,9 @@
 		<Style_Transparent>false</Style_Transparent>
 		
 		<FillTint>
-			<R>134</R>
-			<G>204</G>
-			<B>116</B>
+			<R>218</R>
+			<G>165</G>
+			<B>32</B>
 		</FillTint>
 		<LinesFillTint>
 			<R>0</R>
@@ -1302,9 +1302,9 @@
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
 		<FillTint>
-			<R>224</R>
-			<G>173</G>
-			<B>70</B>
+			<R>218</R>
+			<G>165</G>
+			<B>32</B>
 		</FillTint>
 		<LinesFillTint>
 			<R>0</R>

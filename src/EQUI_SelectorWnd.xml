@@ -336,7 +336,7 @@
 
 	<Ui2DAnimation item = "A_MailBtnNormal">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>88</X>
 				<Y>178</Y>
@@ -353,7 +353,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_MailBtnFlyby">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>114</X>
 				<Y>178</Y>
@@ -370,7 +370,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_MailBtnPressed">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>140</X>
 				<Y>178</Y>
@@ -387,7 +387,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_MailBtnPressedFlyby">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>166</X>
 				<Y>178</Y>
@@ -404,7 +404,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_MailBtnDisabled">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>192</X>
 				<Y>178</Y>
@@ -422,7 +422,7 @@
 
 	<Ui2DAnimation item = "A_GotMailBtnNormal">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>88</X>
 				<Y>204</Y>
@@ -439,7 +439,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_GotMailBtnFlyby">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>114</X>
 				<Y>204</Y>
@@ -456,7 +456,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_GotMailBtnPressed">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>140</X>
 				<Y>204</Y>
@@ -473,7 +473,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_GotMailBtnPressedFlyby">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>166</X>
 				<Y>204</Y>
@@ -491,7 +491,7 @@
 
 	<Ui2DAnimation item = "A_RedMailBtnNormal">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>192</X>
 				<Y>100</Y>
@@ -508,7 +508,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_RedMailBtnFlyby">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>218</X>
 				<Y>100</Y>
@@ -525,7 +525,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_RedMailBtnPressed">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>192</X>
 				<Y>126</Y>
@@ -542,7 +542,7 @@
 	</Ui2DAnimation>
 	<Ui2DAnimation item = "A_RedMailBtnPressedFlyby">
 		<Frames>
-			<Texture>window_pieces04.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>218</X>
 				<Y>126</Y>

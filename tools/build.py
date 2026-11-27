@@ -47,6 +47,8 @@ def flats():
         "nl_panel.tga": Canvas(256, 256, PANEL),
         "nl_inner.tga": Canvas(256, 256, SCRIM + (235,)),
         "nl_shade.tga": Canvas(256, 256, (0, 0, 0, 163)),
+        # Completed achievement rows: green where live's are deep blue.
+        "nl_done.tga": Canvas(32, 32, (20, 72, 36, 255)),
         "nl_vgutter.tga": vg,
         "nl_hgutter.tga": hg,
     }

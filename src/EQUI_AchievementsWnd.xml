@@ -320,7 +320,7 @@
 			<CX>200</CX>
 			<CY>15</CY>
 		</Size>
-		<Text>Category: EverQuest Legends</Text>
+		<Text>Category:</Text>
 		<NoWrap>true</NoWrap>
 	</Label>
 
@@ -416,7 +416,7 @@
 	<Label item="ACH_CategorySummaryCompareLabel">
 		<ScreenID>ACH_CategorySummaryCompareLabel</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Text>Category: EverQuest Legends</Text>
+		<Text>Category:</Text>
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<TopAnchorOffset>5</TopAnchorOffset>

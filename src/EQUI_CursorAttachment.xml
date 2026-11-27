@@ -30,7 +30,7 @@
 		<Animation>BuffIcons</Animation>
 	</StaticAnimation>
 
-<!-- 	Adjustments to SpellGem size for EQL -->
+<!-- 	Adjustments to SpellGem size -->
 	<SpellGem item = "CA_SpellGem">
 		<ScreenID>CA_SpellGem</ScreenID>
 		<RelativePosition>true</RelativePosition>

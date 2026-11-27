@@ -2100,7 +2100,7 @@ WDT_RoundedNoTitle for windows that require a border (titlebar and background op
 		</Titlebar>
 	</WindowDrawTemplate>
 	<WindowDrawTemplate item="WDT_AchievementCompleted">
-		<Background>Achievement_achieved_color.tga</Background>
+		<Background>nl_done.tga</Background>
 		<VSBTemplate>
 			<UpButton>
 				<Normal>A_VSBUpNormal</Normal>

@@ -63,7 +63,7 @@
 	<Ui2DAnimation item = "A_EQBtnNormal">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces05.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>60</X>
 				<Y>26</Y>
@@ -83,7 +83,7 @@
 	<Ui2DAnimation item = "A_EQBtnFlyby">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces05.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>102</X>
 				<Y>26</Y>
@@ -103,7 +103,7 @@
 	<Ui2DAnimation item = "A_EQBtnPressed">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces05.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>144</X>
 				<Y>26</Y>
@@ -123,7 +123,7 @@
 	<Ui2DAnimation item = "A_EQBtnPressedFlyby">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces05.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>186</X>
 				<Y>26</Y>
@@ -143,7 +143,7 @@
 	<Ui2DAnimation item = "A_EQBtnDisabled">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces05.tga</Texture>
+			<Texture>NL_DRAW</Texture>
 			<Location>
 				<X>60</X>
 				<Y>68</Y>

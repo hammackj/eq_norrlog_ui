@@ -345,8 +345,7 @@ def classify(base):
 
     # Gauges: dark track, a white fill that fades right (the XML tints it).
     if base.startswith("GaugeBackground"):
-        return lambda w, h: (lambda cv: (rrect(cv, 0, 0, w, h, min(3, h / 2),
-                                               fill=SCRIM + (190,), border=wash(0.08)), cv)[1])(Canvas(w, h))
+        return lambda w, h: bar_track(w, h, SCRIM + (190,), wash(0.08))
     if base.startswith("GaugeFill"):
         return bar_fill
     if base.startswith("GaugeLines"):
@@ -531,13 +530,21 @@ def hot_button(n, w, h, state):
     return cv
 
 
+# EQ stretches gauge art sideways to the gauge's width (several times over), so
+# anything that varies across the art -- rounded ends, a side border -- smears.
+# Bars are therefore uniform across apart from a smooth shade, and edged only
+# on top and bottom, which are drawn at their real height.
 def bar_fill(w, h):
-    """Gauge fill: opaque, so the scrim never thins the tint. It darkens
-    toward the right instead of fading out, keeping Norrlog's gradient."""
-    cv = Canvas(w, h)
-    r = min(3, h / 2)
-    rrect(cv, 0, 0, w, h, r, fill=(255, 255, 255))
-    gradient_h(cv, 0, 0, w, h, (0, 0, 0), 0.0, 0.22, r=r)
+    """Gauge fill: opaque, so the scrim never thins the tint; darkens toward
+    the right, keeping Norrlog's gradient."""
+    cv = Canvas(w, h, (255, 255, 255, 255))
+    gradient_h(cv, 0, 0, w, h, (0, 0, 0), 0.0, 0.22)
     return cv
 
 
+def bar_track(w, h, fill, edge):
+    cv = Canvas(w, h, fill)
+    if h >= 6:
+        hline(cv, 0, 0, w, edge)
+        hline(cv, 0, h - 1, w, edge)
+    return cv

@@ -10,8 +10,8 @@
 			<Y>0</Y>
 		</Location>
 		<Size>
-			<CX>98</CX>
-			<CY>24</CY>
+			<CX>88</CX>
+			<CY>22</CY>
 		</Size>
 		<Animation>A_CompassOverlay</Animation>
 	</StaticAnimation>
@@ -25,7 +25,7 @@
 		</Location>
 		<Size>
 			<CX>180</CX>
-			<CY>24</CY>
+			<CY>22</CY>
 		</Size>
 		<Animation>A_CompassStrip</Animation>
 	</StaticAnimation>
@@ -39,7 +39,7 @@
 		</Location>
 		<Size>
 			<CX>180</CX>
-			<CY>24</CY>
+			<CY>22</CY>
 		</Size>
 		<Animation>A_CompassStrip</Animation>
 	</StaticAnimation>
