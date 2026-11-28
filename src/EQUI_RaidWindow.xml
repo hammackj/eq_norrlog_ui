@@ -1154,7 +1154,7 @@
 	<TabBox item="RAID_Subwindows">
 		<ScreenID>Subwindows</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<AutoStretch>false</AutoStretch>
+		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>0</LeftAnchorOffset>
 		<TopAnchorOffset>0</TopAnchorOffset>
 		<RightAnchorOffset>0</RightAnchorOffset>
@@ -1172,13 +1172,15 @@
 		<ScreenID />
 		<RelativePosition>false</RelativePosition>
 		<Location>
-			<X>0</X>
-			<Y>0</Y>
+			<X>100</X>
+			<Y>78</Y>
 		</Location>
 		<Size>
-			<CX>0</CX>
-			<CY>0</CY>
+			<CX>410</CX>
+			<CY>420</CY>
 		</Size>
+		<MinVSize>340</MinVSize>
+		<MinHSize>400</MinHSize>
 		<Text>Raid Window</Text>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -1190,7 +1192,7 @@
 		<Style_Closebox>true</Style_Closebox>
 		<Style_Minimizebox>true</Style_Minimizebox>
 		<Style_Border>true</Style_Border>
-		<Style_Sizable>false</Style_Sizable>
+		<Style_Sizable>true</Style_Sizable>
 		<Pieces>RAID_Subwindows</Pieces>
 	</Screen>
 </XML>

@@ -532,7 +532,7 @@
 			<Width>300</Width>
 			<Heading>Name</Heading>
 		</Columns>
-		<TooltipReference>Drop an augmentation here to add it to the Augmentation Storage, or left click and hold on a selected Augmentation to remove it from the Augmentation Storage.</TooltipReference>
+		<TooltipReference>Drop a piece of Hero's Forge equipment here to add it to the Hero's Forge Key Ring, or left click and hold on a selected Hero's Forge piece to remove it from the Hero's Forge Key Ring.</TooltipReference>
 	</Listbox>
 	<Label item ="KRW_HeroForge_CountLabel">
 		<ScreenID>KRW_HeroForge_CountLabel</ScreenID>
@@ -545,7 +545,7 @@
 		<LeftAnchorOffset>4</LeftAnchorOffset>
 		<TopAnchorOffset>8</TopAnchorOffset>
 		<BottomAnchorOffset>34</BottomAnchorOffset>
-		<Text>Augmentation Pieces in storage:</Text>
+		<Text>Hero's Forge Pieces In Key Ring:</Text>
 	</Label>
 	<Button item="KRW_HeroForge_SlotButton">
 		<ScreenID>KRW_HeroForge_SlotButton</ScreenID>
@@ -571,7 +571,7 @@
 			<B>0</B>
 		</BackgroundTextureTint>
 		<Template>BDT_Normal</Template>
-		<TooltipReference>Click here to go to the Marketplace to purchase additional Augmentation Storage slots.</TooltipReference>
+		<TooltipReference>Click here to go to the Marketplace to purchase additional Hero's Forge Key Ring slots.</TooltipReference>
 	</Button>
 	<Page item="KRW_HeroForge_Page">
 		<ScreenID>KRW_HeroForge_Page</ScreenID>
@@ -580,7 +580,7 @@
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
 		<DrawTemplate>WDT_Def</DrawTemplate>
-		<TabText>Augmentation</TabText>
+		<TabText>Hero's Forge</TabText>
 		<TabTextActiveColor>
 			<R>255</R>
 			<G>255</G>
@@ -722,7 +722,7 @@
 			<Width>300</Width>
 			<Heading>Name</Heading>
 		</Columns>
-		<TooltipReference>Drop an activated item here to add it to the Activated Item Storage, or left click and hold on a selected item to remove it from the Activated Item Storage.</TooltipReference>
+		<TooltipReference>Drop an activated item here to add it to the Activated Item Key Ring, or left click and hold on a selected item to remove it from the Activated Item Key Ring.</TooltipReference>
 	</Listbox>
 	<Label item ="KRW_ActivatedItems_CountLabel">
 		<ScreenID>KRW_ActivatedItems_CountLabel</ScreenID>
@@ -735,7 +735,7 @@
 		<LeftAnchorOffset>4</LeftAnchorOffset>
 		<TopAnchorOffset>8</TopAnchorOffset>
 		<BottomAnchorOffset>34</BottomAnchorOffset>
-		<Text>Activated Items in storage:</Text>
+		<Text>Activated Items In Key Ring:</Text>
 	</Label>
 	<Button item="KRW_ActivatedItems_SlotButton">
 		<ScreenID>KRW_ActivatedItems_SlotButton</ScreenID>
@@ -761,7 +761,7 @@
 			<B>0</B>
 		</BackgroundTextureTint>
 		<Template>BDT_Normal</Template>
-		<TooltipReference>Click here to go to the Marketplace to purchase additional Activated Item Storage slots.</TooltipReference>
+		<TooltipReference>Click here to go to the Marketplace to purchase additional Activated Item Key Ring slots.</TooltipReference>
 	</Button>
 	<Page item="KRW_ActivatedItems_Page">
 		<ScreenID>KRW_ActivatedItems_Page</ScreenID>
@@ -818,7 +818,7 @@
 			<Width>300</Width>
 			<Heading>Name</Heading>
 		</Columns>
-		<TooltipReference>Drop a piece of equipment here to add it to the Equipment Storage, or left click and hold on a selected item to remove it from the Equipment Storage. Equipment items are items that can be equipped, aren't stackable, and aren't expendable.</TooltipReference>
+		<TooltipReference>Drop a piece of equipment here to add it to the Equipment Key Ring, or left click and hold on a selected item to remove it from the Equipment Key Ring. Equipment items are items that can be equipped, aren't stackable, and aren't expendable.</TooltipReference>
 	</Listbox>
 	<Label item="KRW_Equipment_CountLabel">
 		<ScreenID>KRW_Equipment_CountLabel</ScreenID>
@@ -831,7 +831,7 @@
 		<LeftAnchorOffset>4</LeftAnchorOffset>
 		<TopAnchorOffset>8</TopAnchorOffset>
 		<BottomAnchorOffset>34</BottomAnchorOffset>
-		<Text>Equipment in storage:</Text>
+		<Text>Equipment In Key Ring:</Text>
 	</Label>
 	<Button item="KRW_Equipment_SlotButton">
 		<ScreenID>KRW_Equipment_SlotButton</ScreenID>
@@ -857,7 +857,7 @@
 			<B>0</B>
 		</BackgroundTextureTint>
 		<Template>BDT_Normal</Template>
-		<TooltipReference>Click here to go to the Marketplace to purchase additional Equipment Storage slots.</TooltipReference>
+		<TooltipReference>Click here to go to the Marketplace to purchase additional Equipment Key Ring slots.</TooltipReference>
 	</Button>
 	<Button item="KRW_Equipment_StoreEquipmentSetsButton">
 		<ScreenID>KRW_Equipment_StoreEquipmentSetsButton</ScreenID>
@@ -945,7 +945,7 @@
 			<CX>517</CX>
 			<CY>510</CY>
 		</Size>
-		<Text>Alternate Storage</Text>
+		<Text>Key Rings</Text>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>

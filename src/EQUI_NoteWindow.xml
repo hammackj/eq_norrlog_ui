@@ -4,11 +4,11 @@
 
 	<STMLbox item = "NW_NoteDisplay">
 		<ScreenID>Note</ScreenID>
-		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<DrawTemplate>WDT_Paper</DrawTemplate>
 		<TextColor>
-				<R>240</R>
-				<G>240</G>
-				<B>240</B>
+				<R>20</R>
+				<G>18</G>
+				<B>14</B>
 		</TextColor>	
 		<RelativePosition>true</RelativePosition>
 		<Style_HScroll>false</Style_HScroll>
@@ -16,7 +16,7 @@
 		<Style_VScroll>true</Style_VScroll>
 		<Style_AutoVScroll>true</Style_AutoVScroll>
 		<Style_Border>false</Style_Border>
-		<Style_Transparent>true</Style_Transparent>
+		<Style_Transparent>false</Style_Transparent>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>

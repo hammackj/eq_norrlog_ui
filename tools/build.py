@@ -49,6 +49,8 @@ def flats():
         "nl_shade.tga": Canvas(256, 256, (0, 0, 0, 163)),
         # Completed achievement rows: green where live's are deep blue.
         "nl_done.tga": Canvas(32, 32, (20, 72, 36, 255)),
+        # notes and books: the client draws their text black, so give it paper
+        "nl_paper.tga": Canvas(32, 32, (226, 222, 210, 255)),
         "nl_vgutter.tga": vg,
         "nl_hgutter.tga": hg,
     }

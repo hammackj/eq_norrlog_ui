@@ -173,7 +173,7 @@
 
 	<Editbox item="BOOK_Page0">
 		<ScreenID>Page0</ScreenID>
-		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<DrawTemplate>WDT_Paper</DrawTemplate>
 		<RelativePosition>true</RelativePosition>
 		<Style_Transparent>false</Style_Transparent>
 		<Style_Border>true</Style_Border>
@@ -186,9 +186,9 @@
 			<CY>246</CY>
 		</Size>
 		<TextColor>
-			<R>250</R>
-			<G>250</G>
-			<B>250</B>
+			<R>20</R>
+			<G>18</G>
+			<B>14</B>
 		</TextColor>
 		<Style_Multiline>true</Style_Multiline>
 	</Editbox>
@@ -196,7 +196,7 @@
 
 	<Editbox item="BOOK_Page1">
 		<ScreenID>Page1</ScreenID>
-		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<DrawTemplate>WDT_Paper</DrawTemplate>
 		<RelativePosition>true</RelativePosition>
 		<Style_Transparent>false</Style_Transparent>
 		<Style_Border>true</Style_Border>
@@ -209,9 +209,9 @@
 			<CY>246</CY>
 		</Size>
 		<TextColor>
-			<R>250</R>
-			<G>250</G>
-			<B>250</B>
+			<R>20</R>
+			<G>18</G>
+			<B>14</B>
 		</TextColor>
 		<Style_Multiline>true</Style_Multiline>
 	</Editbox>
