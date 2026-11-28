@@ -1,10 +1,10 @@
 """Norrlog's look as drawing primitives for the skin's chrome.
 
-The palette and proportions come from Norrlog's overlay stylesheet
-(crates/norrlogd/assets/overlay.css in the eqlparser repo): a near-black scrim
-behind every panel, a faint 1px border, 6px corners on panels and 3-4px on
-chips, cyan for "you", gold accent, red/purple/green for enemy/pet/heal, and
-bars that fill behind the text with a gradient that fades toward the right.
+The palette and proportions come from the Norrlog parser overlay's
+stylesheet: a near-black scrim behind every panel, a faint 1px border, 6px
+corners on panels and 3-4px on chips, cyan for "you", gold accent,
+red/purple/green for enemy/pet/heal, and bars that fill behind the text with
+a gradient that fades toward the right.
 
 Everything is drawn here from shapes, so the skin carries no third-party art.
 """
@@ -19,7 +19,7 @@ def rgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
-# --- palette (overlay.css :root) ------------------------------------------
+# --- palette (the overlay's :root) ---------------------------------------
 SCRIM = (14, 16, 20)            # --scrim-rgb
 WASH = (232, 234, 240)          # --wash-rgb
 TEXT = rgb("e8eaf0")
