@@ -177,6 +177,26 @@ def compass_overlay(w, h):
     return cv
 
 
+DONE = (20, 72, 36)
+
+
+def done_title(w, h, part):
+    """Title strip of a completed achievement: green where live's is blue,
+    with a bright rule down the left edge and along the bottom."""
+    from kit import HEAL, PANEL_ALPHA
+    PANEL = SCRIM + (PANEL_ALPHA,)
+    cv = Canvas(w, h)
+    for y in range(h - 1):
+        hline(cv, 0, y, w, PANEL)
+        hline(cv, 0, y, w, DONE, 0.92)
+    hline(cv, 0, h - 1, w, HEAL, 0.7)
+    if part == "Left":
+        for x in range(3):
+            for y in range(h):
+                cv.blend(x, y, HEAL, 0.9)
+    return cv
+
+
 def extra_art(base, state):
     """Drawing function for a piece classify() has no family rule for."""
     if base in ("NLUnitBack", "NLPowerBack", "NLThinBack"):
@@ -196,6 +216,9 @@ def extra_art(base, state):
     # The client tints the auto-attack outline; white tints to full colour.
     if re.fullmatch(r"AttackIndicator(Top|Bottom|Left|Right)", base):
         return lambda w, h: solid(w, h, (255, 255, 255, 255))
+    m = re.fullmatch(r"Achievement_WindowTitleCompleted(Left|Middle|Right)", base)
+    if m:
+        return lambda w, h: done_title(w, h, m.group(1))
     picture = classic_replacement(base, state)
     if picture is not None:
         return picture
@@ -257,9 +280,6 @@ def classic_replacement(base, state):
     if m and m.group(1) in P.STATUS:
         g, c = P.STATUS[m.group(1)]
         return lambda w, h: P.icon_only(w, h, g, c)
-    m = re.fullmatch(r"Highlight(TopLeft|TopRight|BottomLeft|BottomRight|Top|Bottom|Left|Right)", base)
-    if m:
-        return lambda w, h: P.highlight(w, h, m.group(1))
     if base.startswith("TargetBox") or base == "SmallBlank":
         return lambda w, h: Canvas(w, h)       # invisible in live too
     return None

@@ -99,7 +99,12 @@ def main(out):
     pieces, missing = {}, []
     for name, (fn, frames) in sorted(todo.items()):
         base = name[2:] if name.startswith("A_") else name
-        how = (lambda w, h, c=cuts[name]: c) if name in cuts else classify(base)
+        # Completed-achievement titles have their own (green) picture rather
+        # than the generic cut from the title template.
+        if name in cuts and not base.startswith("Achievement_WindowTitleCompleted"):
+            how = lambda w, h, c=cuts[name]: c
+        else:
+            how = classify(base)
         if not any(w and h for w, h in frames):
             how = lambda w, h: None
         if how is None or how == "keep":
@@ -115,20 +120,27 @@ def main(out):
         for cv in cvs:
             if cv is not None:
                 uniq.setdefault((cv.w, cv.h, tuple(cv.px)), cv)
+    # Each piece sits in a slot one pixel bigger all round, the border copied
+    # from the piece's own edge. The client filters when it stretches a piece
+    # (a 1px-wide title middle across a whole row), and without the copy it
+    # blends in whatever piece happens to be packed next door.
     pages, cur, x, y, shelf = [], None, 0, 0, 0
     for key, cv in sorted(uniq.items(), key=lambda kv: (-kv[1].h, -kv[1].w, kv[0][2])):
-        if cur is None or x + cv.w + 1 > PAGE:
-            x, y, shelf = 0, y + shelf + 1 if cur is not None else 0, 0
-        if cur is None or y + cv.h > PAGE:
+        sw, sh = cv.w + 2, cv.h + 2
+        if cur is None or x + sw > PAGE:
+            x, y, shelf = 0, y + shelf if cur is not None else 0, 0
+        if cur is None or y + sh > PAGE:
             cur = Canvas(PAGE, PAGE)
             pages.append(cur)
             x, y, shelf = 0, 0, 0
-        for yy in range(cv.h):
-            for xx in range(cv.w):
-                cur.put(x + xx, y + yy, cv.get(xx, yy))
-        where[key] = ("nl_chrome%02d.tga" % len(pages), x, y)
-        x += cv.w + 1
-        shelf = max(shelf, cv.h)
+        for yy in range(sh):
+            for xx in range(sw):
+                sx = min(max(xx - 1, 0), cv.w - 1)
+                sy = min(max(yy - 1, 0), cv.h - 1)
+                cur.put(x + xx, y + yy, cv.get(sx, sy))
+        where[key] = ("nl_chrome%02d.tga" % len(pages), x + 1, y + 1)
+        x += sw
+        shelf = max(shelf, sh)
     generated = {}
     for i, pg in enumerate(pages, 1):
         nm = "nl_chrome%02d.tga" % i
