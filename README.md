@@ -51,11 +51,12 @@ frame's texture to `NL_DRAW` with the size you want and give it a drawer in
 ## Releases
 
 GitHub Actions builds and checks every push. Pushing a version tag publishes
-a release with the zipped skin:
+a release with the zipped skin. Add the version's section to `CHANGELOG.md`
+first; the release notes are taken from it.
 
 ```
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.0.2
+git push origin v1.0.2
 ```
 
 ## Based on the EverQuest Legends modern UI

@@ -43,5 +43,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # Notes are this version's section of CHANGELOG.md.
+          awk -v v="## $GITHUB_REF_NAME" '$0 ~ "^## " {on = index($0, v) == 1; next} on' \
+            CHANGELOG.md > notes.md
+          if [ -s notes.md ]; then NOTES=(--notes-file notes.md); else NOTES=(--generate-notes); fi
           gh release create "$GITHUB_REF_NAME" "$ZIP" \
-            --title "Norrlog UI $GITHUB_REF_NAME" --generate-notes
+            --title "Norrlog UI $GITHUB_REF_NAME" "${NOTES[@]}"
