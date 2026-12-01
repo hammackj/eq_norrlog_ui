@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.0.3 (2026-12-01)
+
+Updated for the 2026-12-01 client patch.
+
+- Collection Depot: the new window, bank button and Find Item checkbox come
+  through from the patched client.
+- Added the patch's new expansion logo frames (`A_FOF`), which the skin's
+  animation file would otherwise hide.
+- `tools/refresh_live.py` refreshes the live name list the checks use after a
+  patch.
+
 ## v1.0.2 (2026-11-30)
 
 - Song window: 20 slots instead of 15, so songs no longer overlap in raids.

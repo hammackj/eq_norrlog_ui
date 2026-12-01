@@ -2640,6 +2640,57 @@
 			</Hotspot>
 		</Frames>
 	</Ui2DAnimation>
+	<Ui2DAnimation item="A_FOF">
+		<Frames>
+			<Texture>EQ_expansion_logos2.tga</Texture>
+			<Location>
+				<X>256</X>
+				<Y>384</Y>
+			</Location>
+			<Size>
+				<CX>128</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="A_FOFHover">
+		<Frames>
+			<Texture>EQ_expansion_logos2.tga</Texture>
+			<Location>
+				<X>256</X>
+				<Y>416</Y>
+			</Location>
+			<Size>
+				<CX>128</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="A_FOFSelected">
+		<Frames>
+			<Texture>EQ_expansion_logos2.tga</Texture>
+			<Location>
+				<X>256</X>
+				<Y>448</Y>
+			</Location>
+			<Size>
+				<CX>128</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+		</Frames>
+	</Ui2DAnimation>
 	<Ui2DAnimation item="A_Quarm">
 		<Frames>
 			<Texture>Achievement_hunter_collect_base.tga</Texture>

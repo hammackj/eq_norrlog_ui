@@ -712,6 +712,9 @@ A_ExplorationSubHover
 A_ExplorationSubSelected
 A_ExportBtnFlyby
 A_ExportBtnNormal
+A_FOF
+A_FOFHover
+A_FOFSelected
 A_FaydwerAgentsSub
 A_FaydwerAgentsSubHover
 A_FaydwerAgentsSubSelected
@@ -1648,6 +1651,7 @@ BNK_BankSlot8
 BNK_BankSlot9
 BNK_BankerName
 BNK_ChangeButton
+BNK_CollectionDepot
 BNK_DoneButton
 BNK_DragonHoard
 BNK_FindItemButton
@@ -2253,10 +2257,23 @@ CC_Race_Wood Elf_Overlay_Button
 CC_Tutorial_Button
 CCmdIW_Button
 CD_Cancel_Button
+CD_Exit_Button
+CD_Inspect_Button
+CD_Item_Count_Label
+CD_Item_Count_Number
+CD_Item_List
+CD_NoDataLabel
 CD_No_Button
 CD_OK_Button
+CD_ScreenHideList
+CD_SearchItem_Button
+CD_SearchItem_Input
+CD_Selected_Item_Label
+CD_Selected_Item_Slot
 CD_StaticText1
 CD_TextOutput
+CD_Withdraw_Button
+CD_Withdraw_Uncollected_Button
 CD_Yes_Button
 CHATOPTIONS_AdminChatButton
 CHATOPTIONS_AdminNameButton
@@ -2501,6 +2518,7 @@ Class.tga
 ClassAnim
 ClericDisabledIcon
 ClericIcon
+CollectionDepotWnd
 ColorPickerWnd
 CombatAbilityWnd
 CombatSkillSelectWnd
@@ -2903,6 +2921,7 @@ FIW_RaceSlotCombobox
 FIW_RaceSlotLabel
 FIW_RequestItemButton
 FIW_RequestPreviewButton
+FIW_SearchCollectionDepotButton
 FIW_SearchDepotButton
 FIW_SearchResultLabel
 FIW_StatSlotCombobox
