@@ -502,6 +502,126 @@
 		<AlignRight>false</AlignRight>
 		<AlignLeft>false</AlignLeft>
 	</Label>
+
+	<Label item="SDBW_Buff20_Number">
+		<ScreenID>SDBuff20Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>492</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>21</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="SDBW_Buff21_Number">
+		<ScreenID>SDBuff21Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>516</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>22</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="SDBW_Buff22_Number">
+		<ScreenID>SDBuff22Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>540</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>23</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="SDBW_Buff23_Number">
+		<ScreenID>SDBuff23Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>564</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>24</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
+
+	<Label item="SDBW_Buff24_Number">
+		<ScreenID>SDBuff24Number</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Font>1</Font>
+		<Location>
+			<X>159</X>
+			<Y>588</Y>
+		</Location>
+		<Size>
+			<CX>11</CX>
+			<CY>11</CY>
+		</Size>
+		<Text>25</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<AlignLeft>false</AlignLeft>
+	</Label>
 <!-- End short duration buff number labels	 -->
 
 <!-- Start short duration buff labels -->
@@ -903,6 +1023,106 @@
 		<NoWrap>false</NoWrap>
 		<AlignCenter>false</AlignCenter>
 		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="SDBW_Buff20_Label">
+		<ScreenID>SDBuff20Label</ScreenID>
+		<EQType>620</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="SDBW_Buff21_Label">
+		<ScreenID>SDBuff21Label</ScreenID>
+		<EQType>621</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="SDBW_Buff22_Label">
+		<ScreenID>SDBuff22Label</ScreenID>
+		<EQType>622</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="SDBW_Buff23_Label">
+		<ScreenID>SDBuff23Label</ScreenID>
+		<EQType>623</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+
+	<Label item ="SDBW_Buff24_Label">
+		<ScreenID>SDBuff24Label</ScreenID>
+		<EQType>624</EQType>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Size>
+			<CX>148</CX>
+			<CY>15</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+				<R>240</R>
+				<G>240</G>
+				<B>240</B>
+		</TextColor>
+		<NoWrap>false</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
 	</Label>	
 <!-- End short duration buff labels -->
 	
@@ -961,6 +1181,11 @@
 		<Pieces>SDBW_Buff17_Label</Pieces>
 		<Pieces>SDBW_Buff18_Label</Pieces>
 		<Pieces>SDBW_Buff19_Label</Pieces>
+		<Pieces>SDBW_Buff20_Label</Pieces>
+		<Pieces>SDBW_Buff21_Label</Pieces>
+		<Pieces>SDBW_Buff22_Label</Pieces>
+		<Pieces>SDBW_Buff23_Label</Pieces>
+		<Pieces>SDBW_Buff24_Label</Pieces>
 	</TileLayoutBox>
 
 	<TileLayoutBox item="SDBW_Number">
@@ -998,6 +1223,11 @@
 		<Pieces>SDBW_Buff17_Number</Pieces>
 		<Pieces>SDBW_Buff18_Number</Pieces>
 		<Pieces>SDBW_Buff19_Number</Pieces>
+		<Pieces>SDBW_Buff20_Number</Pieces>
+		<Pieces>SDBW_Buff21_Number</Pieces>
+		<Pieces>SDBW_Buff22_Number</Pieces>
+		<Pieces>SDBW_Buff23_Number</Pieces>
+		<Pieces>SDBW_Buff24_Number</Pieces>
 	</TileLayoutBox>	
 	
 	<Screen item="ShortDurationBuffWindow">
@@ -1009,7 +1239,7 @@
 		</Location>
 		<Size>
 			<CX>196</CX>
-			<CY>483</CY>
+			<CY>603</CY>
 		</Size>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>

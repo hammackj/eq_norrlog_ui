@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.4 (2026-12-01)
+
+- Song window: 25 slots instead of 20.
+
 ## v1.0.3 (2026-12-01)
 
 Updated for the 2026-12-01 client patch.
