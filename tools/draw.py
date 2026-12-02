@@ -231,7 +231,8 @@ def classify(base):
     if extra is not None:
         return extra
 
-    m = re.fullmatch(r"HotButton(\d+)(Normal|Flyby|Pressed|PressedFlyby|Disabled)?", base)
+    # Combat ability slots are drawn the same as hotbar slots.
+    m = re.fullmatch(r"(?:Hot|Combat)Button(\d+)(Normal|Flyby|Pressed|PressedFlyby|Disabled)?", base)
     if m:
         return lambda w, h: hot_button(int(m.group(1)), w, h, st)
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.5 (2026-12-02)
+
+- Combat abilities window: its 8 slots are drawn like the hotbar's instead
+  of the classic art, with the ability icon inset the same way.
+
 ## v1.0.4 (2026-12-01)
 
 - Song window: 25 slots instead of 20.
