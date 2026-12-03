@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.6 (2026-12-02)
+
+- Map: solid black background behind the map instead of the parchment, since
+  map files are coloured for black. The bottom bar no longer clips its
+  buttons.
+- Collection Depot: its own Norrlog layout (rounded frame, compact like the
+  Tradeskill Depot), with the Collected column and Withdraw Uncollected.
+
 ## v1.0.5 (2026-12-02)
 
 - Combat abilities window: its 8 slots are drawn like the hotbar's instead

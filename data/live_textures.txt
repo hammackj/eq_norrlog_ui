@@ -103,6 +103,7 @@ buy_mp_b.tga
 buynow_mp_a.tga
 buynow_mp_b.tga
 buynowbutton_disabled.tga
+cart.tga
 cleric01.tga
 cleric02.tga
 default_spellbook01.tga
@@ -125,6 +126,7 @@ logo_gender.tga
 magician01.tga
 magician02.tga
 magician03.tga
+map_icon.tga
 member_status.tga
 menuicons01.tga
 monk01.tga

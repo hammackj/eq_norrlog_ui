@@ -51,6 +51,8 @@ def flats():
         "nl_done.tga": Canvas(32, 32, (20, 72, 36, 255)),
         # notes and books: the client draws their text black, so give it paper
         "nl_paper.tga": Canvas(32, 32, (226, 222, 210, 255)),
+        # behind the map: map files are coloured for a black background
+        "nl_black.tga": Canvas(32, 32, (0, 0, 0, 255)),
         "nl_vgutter.tga": vg,
         "nl_hgutter.tga": hg,
     }
